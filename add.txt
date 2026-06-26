@@ -1,0 +1,23 @@
+1. marks based on length of detail answer 
+2. llm required ?
+
+How we reduce this problem (what your system already does)
+
+Questions are processed in order
+
+Once a text part is used, the search naturally moves forward
+
+Short answers use keyword matching
+
+Long answers use semantic similarity
+
+
+Handwritten PDF
+   ↓
+OCR (Tesseract)
+   ↓
+LLM (Gemini) → STRUCTURE ONLY
+   ↓
+NLP Core (semantic + rules)
+   ↓
+Score

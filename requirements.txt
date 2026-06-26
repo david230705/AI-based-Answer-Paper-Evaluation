@@ -1,0 +1,8 @@
+pytesseract
+opencv-python
+pdfplumber
+numpy
+scikit-learn
+sentence-transformers
+transformers
+torch
